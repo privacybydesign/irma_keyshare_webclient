@@ -764,9 +764,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@reduxjs/toolkit@npm:^2.14.0":
-  version: 2.14.0
-  resolution: "@reduxjs/toolkit@npm:2.14.0"
+"@reduxjs/toolkit@npm:^2.15.0":
+  version: 2.15.0
+  resolution: "@reduxjs/toolkit@npm:2.15.0"
   dependencies:
     "@standard-schema/spec": "npm:^1.0.0"
     "@standard-schema/utils": "npm:^0.3.0"
@@ -785,7 +785,7 @@ __metadata:
       optional: true
     react-redux:
       optional: true
-  checksum: 10c0/7316d62f9773a2e5d44fdfbf29d54d9b3d133633cdd0d27d43bff1e0b02cde8f600200b6bed7610d3a676f5f68475c05e6960492f1e203873f493f00f6604b9c
+  checksum: 10c0/1a0cdcb2c72b70c7fe750a73798a2537969261144c734431a0e56d63b398109411817ac5cd73a5fe3357cc8dc50cdd203f43293e342ae2a9bc0dfd6a2648fca3
   languageName: node
   linkType: hard
 
@@ -2145,15 +2145,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:^27.1.0":
-  version: 27.1.0
-  resolution: "i18next@npm:27.1.0"
+"i18next@npm:^27.2.6":
+  version: 27.2.6
+  resolution: "i18next@npm:27.2.6"
   peerDependencies:
     typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/f44343faadde4565cb1e77ffa3eaa03b8da1ec9351d4cf5c643970429603158c3a407d0fd5ebf228b4b43a9b79af6f81b77d2deb8283db6662d77720bf9950a3
+  checksum: 10c0/3b6355b61219ba78899f53b312be51197bbac6510b691eced43d0366a8b7d97d9b7a729ff66b2678dafabc6f9e5508a99441be1e4b214a1c75bcf1d69d8610ba
   languageName: node
   linkType: hard
 
@@ -2653,7 +2653,7 @@ __metadata:
     "@eslint-react/eslint-plugin": "npm:^5.30.6"
     "@eslint/js": "npm:^10"
     "@privacybydesign/yivi-frontend": "npm:^1.0.5"
-    "@reduxjs/toolkit": "npm:^2.14.0"
+    "@reduxjs/toolkit": "npm:^2.15.0"
     "@testing-library/dom": "npm:^10"
     "@testing-library/react": "npm:^16"
     "@types/node": "npm:^26.6.6"
@@ -2664,7 +2664,7 @@ __metadata:
     eslint-config-prettier: "npm:^10"
     eslint-plugin-prettier: "npm:^5"
     globals: "npm:^17.14.0"
-    i18next: "npm:^27.1.0"
+    i18next: "npm:^27.2.6"
     jsdom: "npm:^29.1.1"
     postcss: "npm:^8.5.33"
     prettier: "npm:^3"
@@ -2673,7 +2673,7 @@ __metadata:
     react-i18next: "npm:^17.0.8"
     react-redux: "npm:^9.3.1"
     redux: "npm:^5.0.1"
-    sass: "npm:^1.108.1"
+    sass: "npm:^1.108.2"
     stylelint: "npm:^17"
     stylelint-config-recommended-scss: "npm:^17"
     stylelint-prettier: "npm:^5"
@@ -3169,9 +3169,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^1.108.1":
-  version: 1.108.1
-  resolution: "sass@npm:1.108.1"
+"sass@npm:^1.108.2":
+  version: 1.108.2
+  resolution: "sass@npm:1.108.2"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -3182,7 +3182,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10c0/4a7bc41997b0a3b5ec14947571babb84a56587fab155f26af12a4dadf359139e642c1c368e9bbacc7ba874283e821bc600c5d85e1aeb103fb5462cce2491d0a5
+  checksum: 10c0/957bc1d19bf06e2f5d9e6df3a6dc287aedc6b24ce5f343eaaba14a56c0fbe6c4fbfb536040a2e6b02076ccf0fc629c9c9947115157318c343ea416ad938012de
   languageName: node
   linkType: hard
 
