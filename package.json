@@ -6,8 +6,8 @@
   "type": "module",
   "dependencies": {
     "@privacybydesign/yivi-frontend": "^1.0.5",
-    "@reduxjs/toolkit": "^2.15.0",
-    "i18next": "^27.2.6",
+    "@reduxjs/toolkit": "^2.16.0",
+    "i18next": "^27.2.10",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^17.0.8",
