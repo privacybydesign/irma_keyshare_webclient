@@ -18,7 +18,7 @@ RUN node $YARN build
 # Pinned by manifest-list digest so an upstream re-tag of :latest can't flip
 # the Anchore scan between green and red without a source change. Bump the
 # tag + digest together when a CVE patch warrants it.
-FROM joseluisq/static-web-server:2.44.3@sha256:ccf2d666ffe5f8ef2ec96bc40f07757605998c04b78f7d8fdb98a584dd4f5717
+FROM joseluisq/static-web-server:2.44.4@sha256:9816c7236b4ff2b591f0866870943efd56887803bf6fd4e7d7195790933b58d9
 COPY --from=build /app/build /public
 # Attach baseline HTTP security headers (CSP, X-Frame-Options,
 # X-Content-Type-Options, Referrer-Policy) to every response. static-web-server
